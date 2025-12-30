@@ -9,15 +9,15 @@ android_app_import {
     optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 
     required: [
-        "privapp-permissions_app.grapheneos.apps.xml",
+        "privapp-permissions_com.jpb.apps.xml",
     ],
 }
 
 prebuilt_etc {
-    name: "privapp-permissions_app.grapheneos.apps.xml",
+    name: "privapp-permissions_com.jpb.apps.xml",
     product_specific: true,
 
-    src:  "permissions/app.grapheneos.apps.xml",
+    src:  "permissions/com.jpb.apps.xml",
     sub_dir: "permissions",
     filename_from_src: true,
 }
